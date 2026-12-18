@@ -63,10 +63,4 @@ The dashboard explores the Amazon Prime Video catalog through several views:
 
 ---
 
-## Project Structure
 
-```
-├── 1st_dashboard.twbx       # Tableau packaged workbook (open this)
-├── amazon_prime_titles.csv  # Raw dataset
-└── README.md                # This file
-```
